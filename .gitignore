@@ -1,0 +1,4 @@
+# Ignore sensitive files
+*.csv
+info.txt
+upload.txt
